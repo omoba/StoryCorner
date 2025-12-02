@@ -1,0 +1,62 @@
+[
+  {
+    "storyId": 0,
+    "questions": [
+      {"question": "Who were the two best friends in the story?", "options": ["Amir and Hassan", "Hasan and Bilal", "Ali and Omar", "Ahmed and Yusuf"], "answer": "Hasan and Bilal"},
+      {"question": "What sport were they playing when they had their disagreement?", "options": ["Basketball", "Tennis", "Soccer", "Cricket"], "answer": "Soccer"},
+      {"question": "What caused their big argument?", "options": ["A foul in the game", "Lost homework", "Broken toy", "Missing lunch"], "answer": "A foul in the game"},
+      {"question": "How many days did they not speak to each other?", "options": ["Two days", "Three days", "Four days", "One week"], "answer": "Four days"},
+      {"question": "According to the Prophet's teaching, how long is too long to not speak to someone?", "options": ["More than one day", "More than two days", "More than three days", "More than a week"], "answer": "More than three days"},
+      {"question": "Who was the first to say 'Salām' and make peace?", "options": ["Hasan", "Bilal", "Their teacher", "Their parents"], "answer": "Bilal"},
+      {"question": "What did Bilal say to make peace?", "options": ["I'm sorry", "As-salamu alaykum", "Let's be friends", "Forgive me"], "answer": "As-salamu alaykum"},
+      {"question": "Where did Bilal approach Hasan to make peace?", "options": ["In the classroom", "At the soccer field", "By the main gate", "In the cafeteria"], "answer": "By the main gate"},
+      {"question": "What did their teacher Mr. Ahmed say about their reconciliation?", "options": ["Good job", "MashaAllah, you learned a beautiful lesson", "Finally", "I'm proud of you"], "answer": "MashaAllah, you learned a beautiful lesson"},
+      {"question": "What did the boys promise after making peace?", "options": ["To play better soccer", "To study harder", "Never to let small arguments ruin their friendship", "To tell their parents"], "answer": "Never to let small arguments ruin their friendship"}
+    ]
+  },
+  {
+    "storyId": 1,
+    "questions": [
+      {"question": "What day of the week did Amir wake up feeling heavy and sad?", "options": ["Monday", "Friday", "Saturday", "Sunday"], "answer": "Friday"},
+      {"question": "What got lost in the bushes that caused the fight?", "options": ["A book", "A soccer ball", "A toy", "A pencil"], "answer": "A soccer ball"},
+      {"question": "How did Amir describe the feeling in his chest?", "options": ["Light as a feather", "Tight like carrying a heavy backpack", "Empty and hollow", "Warm and fuzzy"], "answer": "Tight like carrying a heavy backpack"},
+      {"question": "Where was Amir's father when he talked to him?", "options": ["In the garden", "In the kitchen reading a book", "At the mosque", "In the living room"], "answer": "In the kitchen reading a book"},
+      {"question": "According to the Prophet's teaching, how long is too long to not speak to a friend?", "options": ["More than one day", "More than two days", "More than three days", "More than a week"], "answer": "More than three days"},
+      {"question": "What did Amir's father compare holding onto anger to?", "options": ["A heavy stone", "A hot coal that burns yourself", "A dark cloud", "A broken toy"], "answer": "A hot coal that burns yourself"},
+      {"question": "What did Amir's father say happens to hearts that stay apart too long?", "options": ["They get stronger", "They get sick like a plant without water", "They become happy", "They forget everything"], "answer": "They get sick like a plant without water"},
+      {"question": "Where did Amir find Hassan to apologize?", "options": ["At school", "At the playground", "Standing with his father after Friday prayer", "At home"], "answer": "Standing with his father after Friday prayer"},
+      {"question": "What did Amir realize about the three-day rule after making peace?", "options": ["It was too short", "Even three days made his heart feel heavy", "It should be longer", "It didn't matter"], "answer": "Even three days made his heart feel heavy"},
+      {"question": "What did Amir learn makes your heart truly shine?", "options": ["Being right in arguments", "Winning games", "Kindness and making peace", "Getting good grades"], "answer": "Kindness and making peace"}
+    ]
+  },
+  {
+    "storyId": 2,
+    "questions": [
+      {"question": "Who reminded Amirah about arrogance?", "options": ["Hasan", "Teacher", "Her mom", "Her sister"], "answer": "Hasan"},
+      {"question": "What did Amirah realize about herself?", "options": ["She was humble", "She had been arrogant", "She was tired", "She was confused"], "answer": "She had been arrogant"},
+      {"question": "What hadith did she recall?", "options": ["He who has an ant's weight of arrogance will not enter Paradise", "Do not waste water", "Help others in difficulty", "Be kind to parents"], "answer": "He who has an ant's weight of arrogance will not enter Paradise"},
+      {"question": "How did Amirah apologize?", "options": ["To her teacher", "To her friends", "To her sister", "To her parents"], "answer": "To her friends"},
+      {"question": "What did Amirah do after apologizing?", "options": ["Boasted more", "Helped friends recite surahs", "Played alone", "Went home early"], "answer": "Helped friends recite surahs"},
+      {"question": "What is the main lesson?", "options": ["Be humble", "Always be proud", "Play more games", "Study harder"], "answer": "Be humble"},
+      {"question": "What did humility help Amirah understand?", "options": ["Friendship is easy", "Arrogance prevents Paradise", "Winning is important", "Games are fun"], "answer": "Arrogance prevents Paradise"},
+      {"question": "Who noticed her arrogance first?", "options": ["Hasan", "Layla", "Teacher", "Her mother"], "answer": "Hasan"},
+      {"question": "How big can arrogance be to affect Paradise?", "options": ["As big as a mountain", "As small as an ant", "As big as a coin", "As big as a house"], "answer": "As small as an ant"},
+      {"question": "What did Amirah focus on after learning the lesson?", "options": ["Helping friends", "Playing alone", "Boasting", "Winning competitions"], "answer": "Helping friends"}
+    ]
+  },
+  {
+    "storyId": 3,
+    "questions": [
+      {"question": "Who helped Sara with her bag?", "options": ["Layla", "Amirah", "Amir", "Hasan"], "answer": "Layla"},
+      {"question": "What difficulty was eased?", "options": ["Homework", "Carrying a bag", "Cleaning classroom", "Finding books"], "answer": "Carrying a bag"},
+      {"question": "What hadith did Layla follow?", "options": ["Help one in difficulty", "Do not waste water", "Pray on time", "Be truthful"], "answer": "Help one in difficulty"},
+      {"question": "What was the result for Sara?", "options": ["Felt happy", "Felt sad", "Felt angry", "Felt confused"], "answer": "Felt happy"},
+      {"question": "What blessing did Layla feel?", "options": ["Peace and happiness", "Tiredness", "Hunger", "Sleepiness"], "answer": "Peace and happiness"},
+      {"question": "What is the lesson of the story?", "options": ["Helping others brings rewards", "Ignoring others", "Playing alone", "Being selfish"], "answer": "Helping others brings rewards"},
+      {"question": "Who benefits when you ease someone's difficulty?", "options": ["Only them", "Both you and them", "No one", "Only yourself"], "answer": "Both you and them"},
+      {"question": "When did Layla help Sara?", "options": ["During lunch", "One day", "During recess", "After school"], "answer": "One day"},
+      {"question": "What should one remember when helping others?", "options": ["It brings reward from Allah", "It tires you", "It is optional", "It wastes time"], "answer": "It brings reward from Allah"},
+      {"question": "What did Sara do after receiving help?", "options": ["Thanked Layla", "Ignored her", "Ran away", "Complained"], "answer": "Thanked Layla"}
+    ]
+  }
+]

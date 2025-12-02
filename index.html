@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hadith Story App</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Hide body by default to prevent login flash on F5 */
+    body {
+      visibility: hidden;
+    }
+  </style>
+</head>
+<body>
+    <div id="auth-container" role="main" aria-labelledby="auth-title">
+      <h2 id="auth-title">Login or Register</h2>
+      <label for="email" class="sr-only">Email Address</label>
+      <input type="email" id="email" placeholder="Email" aria-required="true" autocomplete="email"><br>
+      <label for="password" class="sr-only">Password</label>
+      <input type="password" id="password" placeholder="Password" aria-required="true" autocomplete="current-password"><br>
+      <button id="loginBtn" type="button">Login</button>
+      <button id="registerBtn" type="button">Register</button>
+      <p id="auth-status" role="status" aria-live="polite"></p>
+    </div>
+
+    <div id="logout-container" style="display:none; text-align:right; margin:10px;">
+      <button id="logoutBtn" type="button" aria-label="Logout from account">Logout</button>
+    </div>
+
+    <div class="container" style="display:none;">
+      <div id="hadith-panel"></div>
+      <div id="story-panel">
+          <div id="scroll-hint-arrow" class="scroll-hint-arrow-base">&#x25BC;</div> 
+          <div id="scroll-fade-hint" class="scroll-fade-hint-base"></div>
+          <div class="tile-scroll-wrapper"></div>
+      </div>
+    </div>
+
+    <div id="cover-page" style="display:none; text-align:center;" role="main" aria-labelledby="story-title">
+      <img id="cover-image" src="" alt="Story Cover" style="max-width:80%; height:auto;" />
+      <br>
+      <button id="cover-read-btn" type="button" aria-label="Start reading the story">READ</button>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
